@@ -1,4 +1,4 @@
-# TS3 Turbo Engine 4.0
+# TS3 Turbo Engine 4.1
 
 Mod de desempenho para **The Sims 3** (32 bits). É um arquivo `Turbo.asi`, carregado por um ASI Loader.
 
@@ -9,12 +9,37 @@ Mod de desempenho para **The Sims 3** (32 bits). É um arquivo `Turbo.asi`, carr
 Este é o **único link oficial**. Cópias em outros sites, Discord, pacotes de mods ou "repacks" não
 são autorizadas e podem estar alteradas.
 
+## Novidades da 4.1
+
+- **TPS real:** o menu mostra o valor escolhido e o que o jogo está alcançando de verdade.
+- **Aba Aparência:** 12 temas prontos (Original, Preto, Vermelho, Azul, Verde, Roxo, Rosa, Laranja,
+  Dourado, Cinza, Claro e Plumbob) ou as suas próprias cores de fundo e destaque.
+- **Menu reorganizado:** Início, Desempenho, Memória, Aparência, Avançado, Menu e ajuda, com textos mais simples.
+- **TPS sem trava:** se faltarem arquivos do Turbo, aparece só um aviso. Antes o TPS travava em 1000.
+- **Perfis rápidos ajustados:**
+
+  | Perfil | TPS | Limite de FPS |
+  |---|---|---|
+  | PC fraco | 500 | 30 |
+  | Equilibrado | 1000 | 60 |
+  | Máximo | 3000 | 60 |
+
+- **Pré-carregar pacotes** e **Leitura sequencial** vêm desligados. Ligue no menu, se quiser.
+- **Restaurar padrões** pede um segundo clique, para não apagar tudo sem querer.
+- **Correções:** a troca da tecla do menu pode ser cancelada com `Esc`, teclas especiais e com acento
+  aparecem com o nome certo, cada página abre no topo e o teste de alerta de memória não dispara mais
+  uma limpeza.
+
 ## O que faz
 
 - **Turbo (TPS):** controla a velocidade da simulação (10 a 3000 TPS).
+- **TPS real:** o menu mostra, ao lado do valor escolhido, o que o jogo está alcançando de verdade.
+- **Perfis rápidos:** PC fraco (30 FPS), Equilibrado (60 FPS) e Máximo (60 FPS, TPS no máximo).
 - **Limite de FPS** e **modo janela sem bordas**.
-- **Menu dentro do jogo** (tecla `Insert`).
-- **Memória:** limpeza automática da RAM e pré-carregamento de pacotes na tela inicial.
+- **Menu dentro do jogo** (tecla `Insert`), com temas prontos e cores personalizadas.
+- **Memória:** limpeza automática da RAM.
+- **Opcionais, desligados por padrão:** pré-carregamento de pacotes na tela inicial e leitura sequencial.
+  Ligue no menu, se quiser.
 - **Telemetria** (RAM, CPU) e Discord Rich Presence.
 
 ## Versões do jogo
@@ -34,10 +59,10 @@ Com o jogo aberto, o `Turbo.asi` fica travado: feche o jogo (e o launcher) antes
 
 ### Arquivos do Turbo
 
-Para o TPS funcionar por completo, a pasta `GameData\Shared\Packages` precisa dos 12 arquivos
+Para a instalação ficar completa, a pasta `GameData\Shared\Packages` precisa dos 12 arquivos
 (`DeltaBuild0/1/2`, `FullBuild0/1/2` e os pedaços extras `DeltaBuild0-1`, `FullBuild0-1`,
 `FullBuild1-1`, `FullBuild2-1`, `FullBuild2-2`, `FullBuild2-3`). Sem eles, o mod avisa
-"Instalação incorreta" e trava o TPS em 1000; o resto continua funcionando.
+"Instalação incorreta", mas nada é travado: o TPS e as outras opções continuam funcionando.
 
 ## Licença
 
